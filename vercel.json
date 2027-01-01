@@ -1,12 +1,19 @@
 {
+  "redirects": [
+    {
+      "source": "/planner/",
+      "destination": "/planner",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
-      "source": "/planner{/}?",
+      "source": "/planner",
       "destination": "https://personal-planner-nine-psi.vercel.app/planner"
     },
     {
-      "source": "/planner/:path*",
-      "destination": "https://personal-planner-nine-psi.vercel.app/planner/:path*"
+      "source": "/planner/:path+",
+      "destination": "https://personal-planner-nine-psi.vercel.app/planner/:path+"
     }
   ]
 }
