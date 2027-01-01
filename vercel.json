@@ -4,6 +4,11 @@
       "source": "/planner/",
       "destination": "/planner",
       "permanent": false
+    },
+    {
+      "source": "/calendar/",
+      "destination": "/calendar",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -14,6 +19,14 @@
     {
       "source": "/planner/:path+",
       "destination": "https://personal-planner-nine-psi.vercel.app/planner/:path+"
+    },
+    {
+      "source": "/calendar",
+      "destination": "https://personal-planner-nine-psi.vercel.app/calendar"
+    },
+    {
+      "source": "/calendar/:path+",
+      "destination": "https://personal-planner-nine-psi.vercel.app/calendar/:path+"
     }
   ]
 }
